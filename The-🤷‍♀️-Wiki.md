@@ -1,1 +1,1 @@
-Welcome to the `¯\_(ツ)_/¯` wiki!
+Welcome to the `¯\_(ツ)_/¯` Wiki!
