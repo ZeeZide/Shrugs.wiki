@@ -1,6 +1,3 @@
-<img src="https://shrugs.app/images/MikadoSiteLogo.png"
-     align="right" width="72" height="72" />
-
 Starting w/ build 34 the Cache database lives in:
 ```
 ${HOME}/Library/Group Containers/4GXF3JAMM4.de.zeezide.swift.see1.apps.soy/Library/Caches/ACCOUNT-GUID/conversations.db
