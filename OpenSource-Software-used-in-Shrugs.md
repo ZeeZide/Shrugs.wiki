@@ -1,8 +1,5 @@
-<h3>
-  OpenSource Software used in <a href="https://shrugs.app">Shrugs.app</a>
-  <img src="https://shrugs.app/images/MikadoSiteLogo.png"
-       align="right" width="72" height="72" />
-</h3>
+<img src="https://shrugs.app/images/MikadoSiteLogo.png"
+     align="right" width="72" height="72" />
 
 [Shrugs.app](https://shrugs.app/) uses a few great OpenSource projects. Here is a list of them:
 
