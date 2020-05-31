@@ -1,3 +1,5 @@
+<img src="https://shrugs.app/images/MikadoSiteLogo.png"
+     align="right" width="72" height="72" />
 The logging system is controlled using environment variables.
 
 ### Log Levels
