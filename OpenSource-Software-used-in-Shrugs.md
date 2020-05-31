@@ -1,3 +1,9 @@
+<h3>
+  OpenSource Software used in <a href="https://shrugs.app">Shrugs.app</a>
+  <img src="https://shrugs.app/images/MikadoSiteLogo.png"
+       align="right" width="72" height="72" />
+</h3>
+
 [Shrugs.app](https://shrugs.app/) uses a few great OpenSource projects. Here is a list of them:
 
 - [Emoji Data](https://github.com/iamcal/emoji-data), for Emoji processing ([license](https://shrugs.app/licenses/emoji-data-LICENSE-MIT.txt))
